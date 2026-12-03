@@ -3,7 +3,13 @@
 cd /workspaces/3AHITS-ITSE-Hintringer-Samuel/berichte
 
 #Berichtname
-bericht=$(date +"%Y%m%d")
+bericht=$(date +"%y%m%d")
+
+if [[ -f $bericht.md ]]; then
+    echo "file already exists"
+    exit -1 
+fi
+
 
 #Bericht
 cat << EOF > $bericht.md

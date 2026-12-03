@@ -1,8 +1,8 @@
-https://samuelhintringer.github.io/3AHITS-ITSE-Hintringer-Samuel/berichte/../berichte/20261110.html
+https://samuelhintringer.github.io/3AHITS-ITSE-Hintringer-Samuel/berichte/../berichte/261110.html
 
-https://samuelhintringer.github.io/3AHITS-ITSE-Hintringer-Samuel/berichte/../berichte/20261124.html
+https://samuelhintringer.github.io/3AHITS-ITSE-Hintringer-Samuel/berichte/../berichte/261124.html
 
-https://samuelhintringer.github.io/3AHITS-ITSE-Hintringer-Samuel/berichte/../berichte/20261203.html
+https://samuelhintringer.github.io/3AHITS-ITSE-Hintringer-Samuel/berichte/../berichte/261203.html
 
 https://samuelhintringer.github.io/3AHITS-ITSE-Hintringer-Samuel/berichte/../berichte/250910.html
 
