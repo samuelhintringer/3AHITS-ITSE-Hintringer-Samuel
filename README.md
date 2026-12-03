@@ -1,14 +1,5 @@
 # Arbeitsberichte 
 
-[Arbeitsbericht vom 11.26.2020](berichte/20261110.html)
-
-
-[Arbeitsbericht vom 11.26.2020](berichte/20261124.html)
-
-
-[Arbeitsbericht vom 12.26.2020](berichte/20261203.html)
-
-
 [Arbeitsbericht vom 10.09.2025](berichte/250910.html)
 
 
@@ -58,6 +49,15 @@
 
 
 [Arbeitsbericht vom 17.06.2026](berichte/260617.html)
+
+
+[Arbeitsbericht vom 10.11.2026](berichte/261110.html)
+
+
+[Arbeitsbericht vom 24.11.2026](berichte/261124.html)
+
+
+[Arbeitsbericht vom 03.12.2026](berichte/261203.html)
 
 
 [Arbeitsbericht vom tr.in.20_H](berichte/_Hintringer_Samuel.html)
