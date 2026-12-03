@@ -60,6 +60,3 @@
 [Arbeitsbericht vom 03.12.2026](berichte/261203.html)
 
 
-[Arbeitsbericht vom tr.in.20_H](berichte/_Hintringer_Samuel.html)
-
-
