@@ -1,7 +1,7 @@
 #!/bin/bash
 {
     echo -e "# Arbeitsberichte" "\n"
-    for file in 2*.md; do
+    for file in ../berichte/*.md; do
         basename=$(basename "$file" .md)
 
         jahr="20${basename:0:2}"
@@ -15,7 +15,7 @@
 
 {
     echo -e "# Arbeitsberichte" "\n"
-    for file in 2*.md; do
+    for file in ../berichte/*.md; do
         basename=$(basename "$file" .md)
 
         jahr="20${basename:0:2}"
