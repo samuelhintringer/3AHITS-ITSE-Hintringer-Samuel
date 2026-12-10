@@ -28,5 +28,5 @@ cat << EOF > $bericht.md
 EOF
 
 #Bilderordner
-cd img
-mkdir $bericht 2>/dev/null   
+#cd img
+#mkdir $bericht 2>/dev/null   
