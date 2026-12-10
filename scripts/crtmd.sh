@@ -1,6 +1,9 @@
 #!/usr/bin/env bash
 
-cd /workspaces/3AHITS-ITSE-Hintringer-Samuel/berichte
+name="Samuel Hintringer"
+reponame="$(git config --get remote.origin.url | rev | cut -d/ -f1 | rev | cut -d. -f1)"
+
+cd /workspaces/$reponame/berichte
 
 #Berichtname
 bericht=$(date +"%y%m%d")
@@ -15,7 +18,7 @@ fi
 cat << EOF > $bericht.md
 # Arbeitsbericht
 
-- Name: Samuel Hintringer
+- Name: $name
 - Fach: ITSE
 - Gruppe: 1
 - Datum: $(date +"%d.%m.%Y")
