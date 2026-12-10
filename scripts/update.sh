@@ -1,6 +1,7 @@
 #!/bin/bash
 
-cd /workspaces/3AHITS-ITSE-Hintringer-Samuel/
+reponame="$(git config --get remote.origin.url | rev | cut -d/ -f1 | rev | cut -d. -f1)"
+cd /workspaces/$reponame/
 
 git pull
 git add .
